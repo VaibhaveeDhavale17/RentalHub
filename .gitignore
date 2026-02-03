@@ -1,0 +1,23 @@
+# ==== SPRING BOOT ====
+target/
+*.log
+*.class
+*.jar
+*.war
+
+# ==== REACT ====
+node_modules/
+build/
+dist/
+
+# ==== ENV FILES ====
+.env
+
+# ==== IDE ====
+.idea/
+.vscode/
+*.iml
+
+# ==== OS FILES ====
+.DS_Store
+Thumbs.db
